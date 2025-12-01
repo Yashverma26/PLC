@@ -19,7 +19,7 @@ const SubmitForm = () => {
     formData.append("file", file);
 
     try {
-      const res = await axios.post("http://localhost:5000/api/submit", formData);
+      const res = await axios.post("http://localhost:3000/api/submit", formData);
       console.log(res.data);
       setSuccess(true);
     } catch (error) {

@@ -2,6 +2,7 @@ import React from "react";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 
+
 const Papers = () => {
     return (
         <div style={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
@@ -26,7 +27,7 @@ const Papers = () => {
                         <h2>Explore Papers</h2>
                         <p>Browse through a curated list of research papers on various topics.</p>
                         <a
-                            href="/papers"
+                            href="/View"
                             style={{
                                 display: "inline-block",
                                 marginTop: "10px",
