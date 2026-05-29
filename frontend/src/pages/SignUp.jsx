@@ -24,7 +24,7 @@ const Signup = () => {
     setMessage("");
 
     try {
-      const res = await axios.post("http://localhost:5000/api/auth/signup", formData);
+      await axios.post("http://localhost:5000/api/auth/signup", formData);
 
       setMessage("Signup successful! Please login.");
       setFormData({ name: "", email: "", password: "" });

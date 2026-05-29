@@ -1,0 +1,43 @@
+name: "Bug report"
+about: "Report a bug or unexpected behavior in the frontend or backend."
+title: "[BUG] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "### Describe the bug\nA clear and concise description of what the bug is."
+  - type: input
+    id: environment
+    attributes:
+      label: "Environment"
+      description: "e.g. frontend, backend, OS, browser, Node version"
+      placeholder: "frontend / backend / Windows 10 / Chrome"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the steps to reproduce the behavior"
+      placeholder: "1. Go to ...\n2. Click ...\n3. See error"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+      description: "What you expected to happen"
+      placeholder: "The form submits successfully"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior"
+      description: "What actually happened"
+      placeholder: "Received 500 response"
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional context"
+      description: "Any other information, logs, or screenshots"

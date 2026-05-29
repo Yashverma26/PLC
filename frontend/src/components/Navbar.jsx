@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 const Navbar = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
@@ -22,9 +22,9 @@ const Navbar = () => {
   return (
     <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
       <div className="container">
-        <a className="navbar-brand fw-bold text-primary" href="#">
+        <Link className="navbar-brand fw-bold text-primary" to="/">
           Discover & Share Technology Research
-        </a>
+        </Link>
 
         <button
           className="navbar-toggler"
@@ -37,10 +37,10 @@ const Navbar = () => {
 
         <div className="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
           <ul className="navbar-nav me-auto mb-2 mb-lg-0">
-            <li className="nav-item"><a className="nav-link" href="/home">Home</a></li>
-            <li className="nav-item"><a className="nav-link" href="/papers">Papers</a></li>
-            <li className="nav-item"><a className="nav-link" href="/about">About</a></li>
-            <li className="nav-item"><a className="nav-link" href="/contact">Contact</a></li>
+            <li className="nav-item"><Link className="nav-link" to="/home">Home</Link></li>
+            <li className="nav-item"><Link className="nav-link" to="/papers">Papers</Link></li>
+            <li className="nav-item"><Link className="nav-link" to="/about">About</Link></li>
+            <li className="nav-item"><Link className="nav-link" to="/contact">Contact</Link></li>
           </ul>
 
           <form className="d-flex me-3">
@@ -51,8 +51,8 @@ const Navbar = () => {
           {/* LOGIN / LOGOUT BUTTON */}
           {!isLoggedIn ? (
             <>
-              <a href="/login" className="btn btn-primary">Login</a>
-              <a href="/signup" className="btn btn-primary mx-2">SignUp</a>
+              <Link to="/login" className="btn btn-primary">Login</Link>
+              <Link to="/signup" className="btn btn-primary mx-2">SignUp</Link>
             </>
           ) : (
             <button className="btn btn-danger" onClick={handleLogout}>Logout</button>

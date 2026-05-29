@@ -33,7 +33,7 @@ const UploadDocumentPage = () => {
     formData.append("file", file); // NEW NAME
 
     try {
-      const response = await axios.post("http://localhost:5000/api/documents/upload/",
+      await axios.post("http://localhost:5000/api/documents/upload/",
         formData,
         { headers: { "Content-Type": "multipart/form-data" } }
       );
